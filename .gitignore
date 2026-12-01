@@ -13,3 +13,7 @@ out/
 !.env.example
 .venv/
 venv/
+.turbo/
+coverage/
+Pods/
+DerivedData/
