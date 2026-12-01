@@ -4,3 +4,12 @@ tools/out/
 .DS_Store
 __pycache__/
 *.pyc
+dist/
+.next/
+out/
+*.log
+.env
+.env.*
+!.env.example
+.venv/
+venv/
